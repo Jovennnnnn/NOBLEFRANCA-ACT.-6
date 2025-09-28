@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>iLearnIT - Login System</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.3/jquery.validate.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body> 
+    <header class="header">
+        <h1>iLearnIT</h1>
+        <p class="quote">"Empowering minds through technology"</p>
+    </header>
+
+    <main class="main-content">
+        <div id="login-form">
+            <h2>Login</h2>
+            <p class="sample-text">Enter your credentials to access your account</p>
+            <form id="login">
+                <div class="input-group">
+                    <label for="username">Username:</label>
+                    <input type="username" id="username" name="username" placeholder="Enter your username">
+                </div>
+                <div class="input-group">
+                    <label for="password">Password:</label>
+                    <div>
+                        <input type="password" id="password" name="password" placeholder="Enter your password">
+                        <i class="fas fa-eye eye-icon" onclick="togglePassword('password')"></i>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-login">
+                    <i class="fas fa-right-to-bracket"></i> Login
+                </button>
+            </form>
+            <p>Don't have an account? <a href="#" id="register-link">Register</a></p>
+        </div>
+
+        <div id="registration-form" style="display:none;">
+            <h2>Register</h2>
+            <p class="sample-text">Create your account to start learning</p>
+            <form id="register">
+                <div class="input-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name">
+                </div>
+                <div class="input-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email address">
+                </div>
+                <div class="input-group">
+                    <label for="new_password">Password:</label>
+                    <div>
+                        <input type="password" id="new_password" name="new_password" placeholder="Enter your password">
+                        <i class="fas fa-eye eye-icon" onclick="togglePassword('new_password')"></i>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label for="confirm_password">Confirm Password:</label>
+                    <div>
+                        <input type="password" id="confirm_password" name="confirm_password" placeholder="Confirm your password">
+                        <i class="fas fa-eye eye-icon" onclick="togglePassword('confirm_password')"></i>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-register">
+                    <i class="fas fa-user-plus"></i> Register
+                </button>
+            </form>
+            <p>Already have an account? <a href="#" id="login-link">Login</a></p>
+        </div>
+
+        <div id="landing-page" style="display:none;">
+            <h2>Welcome, <span id="username-display"></span>!</h2>
+            <p class="sample-text">You have successfully logged in to iLearnIT</p>
+            <p>Start your learning journey today!</p>
+            <button id="logout" class="btn btn-logout">
+                <i class="fas fa-right-from-bracket"></i> Logout
+            </button>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 iLearnIT. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
